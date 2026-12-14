@@ -122,7 +122,7 @@
           </tr>
           <tr>
             <td>Geofences and commands</td>
-            <td>Geofences you draw, and commands you send to a device, for example an over-speed limit.</td>
+            <td>Geofences you draw, commands you send to a device (for example an over-speed limit), and records of those commands.</td>
             <td>You</td>
             <td>To make those features work and keep a record of what was sent.</td>
           </tr>
@@ -195,11 +195,14 @@
           <tr><td>Report data: location history, trips, stops, ignition events and other report fields</td><td>3 months, then deleted automatically</td></tr>
           <tr><td>Alarms</td><td>5 days, then deleted automatically</td></tr>
           <tr><td>Account and contact details</td><td>Until the account is deleted</td></tr>
-          <tr><td>Sign-in sessions</td><td>Until they expire or you sign out</td></tr>
+          <tr><td>Sign-in sessions and refresh tokens</td><td>Until they expire or you sign out; removed when the account is deleted</td></tr>
+          <tr><td>Device command logs</td><td>Deleted when the user account associated with the logs is deleted. No separate automatic retention period is currently specified.</td></tr>
+          <tr><td>IOPGPS connection credentials</td><td>Deleted when the associated user account is deleted.</td></tr>
+          <tr><td>Geofence configurations</td><td>Stored against GPS devices and are not automatically removed when a user account is deleted. No fixed automatic deletion period is currently specified.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>When you delete your account, your account details, notification settings and sign-in sessions are removed. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
+    <p>When you delete your account, your account details, notification settings, sign-in sessions, IOPGPS connection credentials and user-associated command logs are removed. Saved login credentials for the deleted account are also removed from the phone used to complete in-app deletion. Geofence configurations and GPS device/vehicle records are not automatically erased; see the deletion page for details. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
 
     <h2 id="rights">7. Your choices and rights</h2>
     <ul>

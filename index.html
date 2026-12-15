@@ -198,11 +198,11 @@
           <tr><td>Sign-in sessions and refresh tokens</td><td>Until they expire or you sign out; removed when the account is deleted</td></tr>
           <tr><td>Device command logs</td><td>Deleted when the user account associated with the logs is deleted. No separate automatic retention period is currently specified.</td></tr>
           <tr><td>IOPGPS connection credentials</td><td>Deleted when the associated user account is deleted.</td></tr>
-          <tr><td>Geofence configurations</td><td>Deleted 90 days after they are created. A one-time geofence is deleted as soon as it triggers. A geofence is also deleted if you delete it, or when its device is removed. Geofences are stored against GPS devices, so deleting a user account does not itself remove them.</td></tr>
+          <tr><td>Geofence configurations</td><td>Deleted 3 months after they are created. A one-time geofence is deleted as soon as it triggers. A geofence is also deleted if you delete it, or when its device is removed. Geofences are stored against GPS devices, so deleting a user account does not itself remove them.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>When you delete your account, your account details, notification settings, sign-in sessions, IOPGPS connection credentials and user-associated command logs are removed. Saved login credentials for the deleted account are also removed from the phone used to complete in-app deletion. GPS device/vehicle records are not automatically erased, and geofences follow their own schedule (90 days after creation, after a one-time trigger, or when the device is removed); see the deletion page for details. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
+    <p>When you delete your account, your account details, notification settings, sign-in sessions, IOPGPS connection credentials and user-associated command logs are removed. Saved login credentials for the deleted account are also removed from the phone used to complete in-app deletion. GPS device/vehicle records are not automatically erased, and geofences follow their own schedule (3 months after creation, after a one-time trigger, or when the device is removed); see the deletion page for details. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
 
     <h2 id="rights">7. Your choices and rights</h2>
     <ul>
@@ -235,7 +235,7 @@
       <table>
         <thead><tr><th>Date</th><th>What changed</th></tr></thead>
         <tbody>
-          <tr><td>15 December 2026</td><td>Clarified deletion of IOPGPS credentials and command logs, saved login handling, and retention of device-linked geofence configurations. Geofences are now deleted 90 days after creation, right after a one-time geofence triggers, or when the device is removed.</td></tr>
+          <tr><td>15 December 2026</td><td>Clarified deletion of IOPGPS credentials and command logs, saved login handling, and retention of device-linked geofence configurations. Geofences are now deleted 3 months after creation, right after a one-time geofence triggers, or when the device is removed.</td></tr>
           <tr><td>10 December 2026</td><td>New layout. Report data is kept for 3 months and alarms for 5 days.</td></tr>
           <tr><td>7 December 2026</td><td>First version.</td></tr>
         </tbody>

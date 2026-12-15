@@ -180,6 +180,8 @@
           <tr><td>IOPGPS (GPS device platform)</td><td>Device and tracking data</td><td>The tracking devices report to this platform, and we exchange data with it to provide tracking.</td></tr>
           <tr><td>Expo, Google Firebase Cloud Messaging, Apple Push Notification service</td><td>Push token and notification content</td><td>To deliver push notifications.</td></tr>
           <tr><td>Google Maps</td><td>Map requests from the app</td><td>To display maps.</td></tr>
+          <tr><td>OpenStreetMap Nominatim (address lookup)</td><td>Rounded coordinates of a vehicle stop (no name, account or device ID)</td><td>To turn a stop location into a street address for reports.</td></tr>
+          <tr><td>Email delivery provider</td><td>Your email address and the report you ask us to send</td><td>Only when you use “send report by email”.</td></tr>
           <tr><td>Railway (hosting)</td><td>All service data, stored on our behalf</td><td>Runs our servers and database.</td></tr>
           <tr><td>Authorities</td><td>Only what the law requires</td><td>When we receive a valid legal request.</td></tr>
         </tbody>
@@ -235,7 +237,7 @@
       <table>
         <thead><tr><th>Date</th><th>What changed</th></tr></thead>
         <tbody>
-          <tr><td>15 December 2026</td><td>Clarified deletion of IOPGPS credentials and command logs, saved login handling, and retention of device-linked geofence configurations. Geofences are now deleted 3 months after creation, right after a one-time geofence triggers, or when the device is removed.</td></tr>
+          <tr><td>15 December 2026</td><td>Clarified deletion of IOPGPS credentials and command logs, saved login handling, and retention of device-linked geofence configurations. Added OpenStreetMap Nominatim and email delivery to the list of providers. Geofences are now deleted 3 months after creation, right after a one-time geofence triggers, or when the device is removed.</td></tr>
           <tr><td>10 December 2026</td><td>New layout. Report data is kept for 3 months and alarms for 5 days.</td></tr>
           <tr><td>7 December 2026</td><td>First version.</td></tr>
         </tbody>

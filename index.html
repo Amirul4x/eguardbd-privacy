@@ -21,7 +21,7 @@
 
 <section class="hero">
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 15 December 2026 · Last updated 15 December 2026</p>
+  <p class="meta">Effective 15 December 2026 · Last updated 30 December 2026</p>
   <p class="lede">E Guard BD helps you see where your vehicles are. This policy explains, in plain language, what information we handle to do that, why, who we share it with, and the control you have over it.</p>
 </section>
 
@@ -104,7 +104,7 @@
           </tr>
           <tr>
             <td>Device and vehicle details</td>
-            <td>Device ID (IMEI), device and vehicle names, plate number, vehicle type, service and licence expiry dates.</td>
+            <td>Device ID (IMEI), device and vehicle names, device SIM card number, plate number, VIN, contract number, vehicle brand, type, series, year and colour, service and licence expiry dates. Optional vehicle contact fields: vehicle owner, contact person, phone number, email and post code.</td>
             <td>You, your distributor and the GPS platform</td>
             <td>To identify each device and show its status.</td>
           </tr>
@@ -131,6 +131,18 @@
             <td>Push notification token, phone platform (Android or iOS) and your notification settings (sound, vibration, Long Beep, alarm types).</td>
             <td>Your phone and the app</td>
             <td>To deliver the alarm notifications you want.</td>
+          </tr>
+          <tr>
+            <td>Licence use records</td>
+            <td>Who added or renewed a device licence and who paid for it (names), the licence type and quantity, the remaining balance, the date, and the devices concerned (IMEI, device name, customer name and previous expiry date).</td>
+            <td>Created by the service when a licence is used</td>
+            <td>To show licence history and account for licences.</td>
+          </tr>
+          <tr>
+            <td>Scheduled command tasks</td>
+            <td>Task name, the name of the person who created it, the command (engine stop or resume), the device IMEIs, the schedule and the result of the last run.</td>
+            <td>You and the service</td>
+            <td>To run the command at the time you choose and show what happened.</td>
           </tr>
           <tr>
             <td>Technical and security data</td>
@@ -163,7 +175,7 @@
         <thead><tr><th>Permission</th><th>What we use it for</th><th>If you say no</th></tr></thead>
         <tbody>
           <tr><td>Location (while using the app)</td><td>Show your own position on the map. Never read in the background. Not uploaded.</td><td>You can still see your vehicles; your own position is not shown.</td></tr>
-          <tr><td>Camera</td><td>Scan a device barcode or IMEI when adding a device. Images are not saved or uploaded.</td><td>Type the device ID by hand instead.</td></tr>
+          <tr><td>Camera</td><td>Scan a device barcode or IMEI to add, find or select a device. Images are not saved or uploaded.</td><td>Type the device ID by hand instead.</td></tr>
           <tr><td>Notifications</td><td>Show alarm notifications.</td><td>You will not receive alarm notifications; alarms still appear inside the app.</td></tr>
           <tr><td>Secure storage (“Remember this account”)</td><td>Keep your login in your phone’s encrypted secure storage if you choose to.</td><td>You sign in each time.</td></tr>
         </tbody>
@@ -177,9 +189,10 @@
         <thead><tr><th>Who</th><th>What they receive</th><th>Why</th></tr></thead>
         <tbody>
           <tr><td>Your distributor and platform administrators</td><td>Your account, devices and vehicle data they manage</td><td>They run your account and support you.</td></tr>
-          <tr><td>IOPGPS (GPS device platform)</td><td>Device and tracking data</td><td>The tracking devices report to this platform, and we exchange data with it to provide tracking.</td></tr>
+          <tr><td>IOPGPS (GPS device platform)</td><td>Device and tracking data, including the device and vehicle details you enter</td><td>The tracking devices report to this platform, and we exchange data with it to provide tracking.</td></tr>
           <tr><td>Expo, Google Firebase Cloud Messaging, Apple Push Notification service</td><td>Push token and notification content</td><td>To deliver push notifications.</td></tr>
           <tr><td>Google Maps</td><td>Map requests from the app</td><td>To display maps.</td></tr>
+          <tr><td>Your phone’s address service (Google on Android, Apple on iOS)</td><td>Coordinates of the alarm you open (from the vehicle’s device, not your phone)</td><td>To show the street address of an alarm.</td></tr>
           <tr><td>OpenStreetMap Nominatim (address lookup)</td><td>Rounded coordinates of a vehicle stop (no name, account or device ID)</td><td>To turn a stop location into a street address for reports.</td></tr>
           <tr><td>Google (Gmail), email delivery</td><td>Your email address and the report you ask us to send</td><td>Only when you use “send report by email”.</td></tr>
           <tr><td>Railway (hosting)</td><td>All service data, stored on our behalf</td><td>Runs our servers and database.</td></tr>
@@ -199,12 +212,14 @@
           <tr><td>Account and contact details</td><td>Until the account is deleted</td></tr>
           <tr><td>Sign-in sessions and refresh tokens</td><td>Until they expire or you sign out; removed when the account is deleted</td></tr>
           <tr><td>Device command logs</td><td>Deleted when the user account associated with the logs is deleted. No separate automatic retention period is currently specified.</td></tr>
+          <tr><td>Licence use records</td><td>Kept after an account is deleted, including the names in them. No automatic deletion period is currently specified.</td></tr>
+          <tr><td>Scheduled command tasks</td><td>Kept after an account is deleted, including the creator’s name. A pending task of a deleted account is cancelled when it next comes due. No automatic deletion period is currently specified.</td></tr>
           <tr><td>IOPGPS connection credentials</td><td>Deleted when the associated user account is deleted.</td></tr>
           <tr><td>Geofence configurations</td><td>Deleted 3 months after they are created. A one-time geofence is deleted as soon as it triggers. A geofence is also deleted if you delete it, or when its device is removed. Geofences are stored against GPS devices, so deleting a user account does not itself remove them.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>When you delete your account, your account details, notification settings, sign-in sessions, IOPGPS connection credentials and user-associated command logs are removed. Saved login credentials for the deleted account are also removed from the phone used to complete in-app deletion. GPS device/vehicle records are not automatically erased, and geofences follow their own schedule (3 months after creation, after a one-time trigger, or when the device is removed); see the deletion page for details. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
+    <p>When you delete your account, your account details, notification settings, sign-in sessions, IOPGPS connection credentials and user-associated command logs are removed. Saved login credentials for the deleted account are also removed from the phone used to complete in-app deletion. GPS device/vehicle records (including vehicle contact fields), licence use records and scheduled command tasks are not automatically erased, and geofences follow their own schedule (3 months after creation, after a one-time trigger, or when the device is removed); see the deletion page for details. See <a href="delete-account.html">Delete your account</a> for what is deleted and what may remain.</p>
 
     <h2 id="rights">7. Your choices and rights</h2>
     <ul>
@@ -237,6 +252,7 @@
       <table>
         <thead><tr><th>Date</th><th>What changed</th></tr></thead>
         <tbody>
+          <tr><td>30 December 2026</td><td>Added licence use records, scheduled command tasks, more vehicle details and alarm address lookup, and explained what is kept after an account is deleted.</td></tr>
           <tr><td>15 December 2026</td><td>First version.</td></tr>
         </tbody>
       </table>

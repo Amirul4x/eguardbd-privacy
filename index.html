@@ -78,7 +78,7 @@
 
     <h2 id="overview">1. Overview</h2>
     <p>E Guard BD (“we”, “us”, “our”) provides a GPS fleet-monitoring service made up of a mobile app and the servers behind it (together, “the service”). It shows the live position, trip history, alarms and status of vehicles fitted with GPS tracking devices, and lets distributors manage the devices and customer accounts they are responsible for.</p>
-    <p>Accounts are created by a distributor or through the in-app distributor sign-up. The service is intended for adults and business users.</p>
+    <p>Accounts are created by a distributor or through the in-app distributor sign-up (a sign-up is reviewed before it is approved). When a distributor creates an account for a customer or sub-distributor, a matching account is also created on the IOPGPS platform. The service is intended for adults and business users.</p>
     <p>This policy applies to the service. If you have a question about it, <a href="#contact">contact us</a>.</p>
 
     <h2 id="collect">2. Information we collect</h2>
@@ -145,6 +145,12 @@
             <td>To run the command at the time you choose and show what happened.</td>
           </tr>
           <tr>
+            <td>IOPGPS connection details <span class="pill">distributors with their own IOPGPS account</span></td>
+            <td>IOPGPS App ID, Secret Key (stored encrypted) and IOPGPS account ID.</td>
+            <td>You</td>
+            <td>To connect your IOPGPS account so your devices can be shown and managed.</td>
+          </tr>
+          <tr>
             <td>Technical and security data</td>
             <td>Sign-in sessions and refresh tokens, and basic server logs.</td>
             <td>The app and our servers</td>
@@ -189,12 +195,12 @@
         <thead><tr><th>Who</th><th>What they receive</th><th>Why</th></tr></thead>
         <tbody>
           <tr><td>Your distributor and platform administrators</td><td>Your account, devices and vehicle data they manage</td><td>They run your account and support you.</td></tr>
-          <tr><td>IOPGPS (GPS device platform)</td><td>Device and tracking data, including the device and vehicle details you enter</td><td>The tracking devices report to this platform, and we exchange data with it to provide tracking.</td></tr>
+          <tr><td>IOPGPS (GPS device platform)</td><td>Device and tracking data, the device and vehicle details you enter, and commands sent to devices. When a distributor creates an account: its username, name and initial password, and later changes to the name. When you connect your own IOPGPS account: your App ID and a signature made from your Secret Key.</td><td>The tracking devices report to this platform, and we exchange data with it to provide tracking, accounts and device licences.</td></tr>
           <tr><td>Expo, Google Firebase Cloud Messaging, Apple Push Notification service</td><td>Push token and notification content</td><td>To deliver push notifications.</td></tr>
-          <tr><td>Google Maps</td><td>Map requests from the app</td><td>To display maps.</td></tr>
+          <tr><td>Google Maps</td><td>Map requests from the app, and the vehicle’s coordinates when you tap navigate</td><td>To display maps and give directions to a vehicle.</td></tr>
           <tr><td>Your phone’s address service (Google on Android, Apple on iOS)</td><td>Coordinates of the alarm you open (from the vehicle’s device, not your phone)</td><td>To show the street address of an alarm.</td></tr>
           <tr><td>OpenStreetMap Nominatim (address lookup)</td><td>Rounded coordinates of a vehicle stop (no name, account or device ID)</td><td>To turn a stop location into a street address for reports.</td></tr>
-          <tr><td>Google (Gmail), email delivery</td><td>Your email address and the report you ask us to send</td><td>Only when you use “send report by email”.</td></tr>
+          <tr><td>Google (Gmail), email delivery</td><td>The email address you enter and the report you ask us to send</td><td>Only when you use “send report by email”.</td></tr>
           <tr><td>Railway (hosting)</td><td>All service data, stored on our behalf</td><td>Runs our servers and database.</td></tr>
           <tr><td>Authorities</td><td>Only what the law requires</td><td>When we receive a valid legal request.</td></tr>
         </tbody>
@@ -210,10 +216,12 @@
           <tr><td>Report data: location history, trips, stops, ignition events and other report fields</td><td>3 months, then deleted automatically</td></tr>
           <tr><td>Alarms</td><td>5 days, then deleted automatically</td></tr>
           <tr><td>Account and contact details</td><td>Until the account is deleted</td></tr>
-          <tr><td>Sign-in sessions and refresh tokens</td><td>Until they expire or you sign out; removed when the account is deleted</td></tr>
+          <tr><td>Sign-in sessions and refresh tokens</td><td>Removed when you sign out or your password is changed, and when the account is deleted. An expired session can no longer be used.</td></tr>
           <tr><td>Device command logs</td><td>Deleted when the user account associated with the logs is deleted. No separate automatic retention period is currently specified.</td></tr>
           <tr><td>Licence use records</td><td>Kept after an account is deleted, including the names in them. No automatic deletion period is currently specified.</td></tr>
           <tr><td>Scheduled command tasks</td><td>Kept after an account is deleted, including the creator’s name. A pending task of a deleted account is cancelled when it next comes due. No automatic deletion period is currently specified.</td></tr>
+          <tr><td>Address lookup cache (rounded coordinates and street address, not linked to an account)</td><td>No automatic deletion period is currently specified.</td></tr>
+          <tr><td>Accounts and records held by IOPGPS</td><td>Not deleted automatically when you delete your E Guard BD account. See <a href="delete-account.html">Delete your account</a>.</td></tr>
           <tr><td>IOPGPS connection credentials</td><td>Deleted when the associated user account is deleted.</td></tr>
           <tr><td>Geofence configurations</td><td>Deleted 3 months after they are created. A one-time geofence is deleted as soon as it triggers. A geofence is also deleted if you delete it, or when its device is removed. Geofences are stored against GPS devices, so deleting a user account does not itself remove them.</td></tr>
         </tbody>
@@ -224,7 +232,7 @@
     <h2 id="rights">7. Your choices and rights</h2>
     <ul>
       <li><strong>Access and correction:</strong> see and update your details in the app, or ask us for a copy or a correction.</li>
-      <li><strong>Deletion:</strong> delete your account in the app, in <em>Profile → Account Security → Delete Account</em>, or ask us to do it.</li>
+      <li><strong>Deletion:</strong> delete your account in the app, in <em>Me → Account Security → Delete Account</em>, or ask us to do it.</li>
       <li><strong>Notifications:</strong> change alarm types, sound and vibration in the app, or turn notifications off in your phone settings.</li>
       <li><strong>Location and camera:</strong> turn them off any time in your phone settings.</li>
       <li><strong>Objection and complaints:</strong> tell us if you disagree with how we handle your information. We will reply within 30 days.</li>
@@ -233,8 +241,9 @@
 
     <h2 id="security">8. Security</h2>
     <ul>
-      <li>Data travels over encrypted (HTTPS) connections.</li>
-      <li>Passwords are stored only as one-way hashes.</li>
+      <li>Data between the app and our servers travels over encrypted (HTTPS) connections.</li>
+      <li>IOPGPS Secret Keys are stored encrypted.</li>
+      <li>Our servers store account passwords only as one-way hashes.</li>
       <li>Login tokens on your phone are kept in encrypted secure storage.</li>
       <li>Each user can see only the devices and accounts they are allowed to.</li>
     </ul>
@@ -247,12 +256,12 @@
     <p>The service is not meant for children under 18, and we do not knowingly collect their information. If you think a child has given us information, contact us and we will delete it.</p>
 
     <h2 id="changes">11. Changes to this policy</h2>
-    <p>We may update this policy as the service changes. We will change the date at the top and, for important changes, tell you in the app. Earlier versions are listed below.</p>
+    <p>We may update this policy as the service changes. We will change the date at the top and list what changed below. Earlier versions are listed below.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Date</th><th>What changed</th></tr></thead>
         <tbody>
-          <tr><td>30 December 2026</td><td>Added licence use records, scheduled command tasks, more vehicle details and alarm address lookup, and explained what is kept after an account is deleted.</td></tr>
+          <tr><td>30 December 2026</td><td>Added licence use records, scheduled command tasks, more vehicle details and alarm address lookup, explained what is kept after an account is deleted, and described the accounts created on IOPGPS and the IOPGPS connection details.</td></tr>
           <tr><td>15 December 2026</td><td>First version.</td></tr>
         </tbody>
       </table>

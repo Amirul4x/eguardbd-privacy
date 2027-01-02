@@ -281,7 +281,7 @@
 </div>
 
 <footer class="site-footer">
-  © 2026 E Guard BD · <a href="index.html">Privacy Policy</a> · <a href="delete-account.html">Delete your account</a>
+  © <span id="year">2027</span> E Guard BD · <a href="index.html">Privacy Policy</a> · <a href="delete-account.html">Delete your account</a>
 </footer>
 
 <script>
@@ -303,5 +303,6 @@
     });
   })();
 </script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
